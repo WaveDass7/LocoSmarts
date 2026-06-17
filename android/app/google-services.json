@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690652029870",
+    "project_id": "loco-db499",
+    "storage_bucket": "loco-db499.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690652029870:android:aee52f55b47f84a9ce1e3f",
+        "android_client_info": {
+          "package_name": "com.bhagattechnovations.locosmarts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQmE_MJXj2Ud0yhi7YusUm4E1--9tEtXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
